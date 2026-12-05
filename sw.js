@@ -1,4 +1,4 @@
-const cacheName='emia66-'+self.registration.scope+'-v1';
+const cacheName='emia66-'+self.registration.scope+'-v2';
 const assets=['./','./index.html','./app.js','./xlsx.js','./manifest.json','./icon192.png','./icon512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(assets)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
